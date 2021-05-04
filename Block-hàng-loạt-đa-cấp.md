@@ -1,6 +1,8 @@
 ## Disclamer
 **Script chỉ sử dụng để block những người đa cấp có trong CSDL. Script không dùng để thu thập bất kì thông tin của người dùng! Chi tiết script có thể xem tại [đây](https://github.com/phamleduy04/chongdacap-website/blob/main/backend/script.js)**
 
+**Chỉ nên chạy script 1-2 lần/tháng**
+
 ## Hướng dẫn
 **Bạn cũng có thể xem video ở [đây](https://youtu.be/omt_krxUmco)**
 
